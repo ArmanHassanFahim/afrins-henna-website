@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hand-drawn henna art, made slowly and meant to be remembered." />
+  <title>Hearth & Henna | Custom henna art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">Free US shipping on orders over $75 <span>✦</span> Booking August + September celebrations</div>
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Hearth and Henna home"><span>H</span>earth <i>&</i> Henna</a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="#shop">Shop designs</a><a href="#custom">Custom commissions</a><a href="#story">Our story</a></nav>
+    <button class="cart-button" id="openCart" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
+  </header>
+  <main id="top">
+    <section class="hero"><div class="hero-copy"><p class="eyebrow">Hand-drawn in Brooklyn · shipped everywhere</p><h1>Wear a little<br /><em>wonder.</em></h1><p class="hero-intro">Botanical henna designs for the days you want to mark. Made with natural paste, a steady hand, and a soft spot for ceremony.</p><a class="button button-dark" href="#shop">Explore the collection <span>↘</span></a><div class="hero-note"><span class="star">✳</span><span>Temporary art<br />permanent feeling</span></div></div><div class="hero-art"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=85" alt="Close-up of delicate botanical artwork" /><div class="hero-sticker">natural<br /><b>+ kind</b></div><div class="vertical-label">EST. 2017 · H&H</div></div></section>
+    <section class="ticker" aria-label="Shop highlights"><span>✦ CONSCIOUSLY MADE</span><span>✦ DESIGNED TO LAST 7–14 DAYS</span><span>✦ NO SYNTHETIC DYES</span><span>✦ CONSCIOUSLY MADE</span></section>
+    <section class="shop-section" id="shop"><div class="section-heading"><div><p class="eyebrow">The ready-to-wear edit</p><h2>Choose your <em>feeling.</em></h2></div><p class="section-description">Peel, press, and let the story unfold. Every design is hand-drawn onto transfer paper for an easy, beautiful application at home.</p></div><div class="shop-controls"><div class="filter-tabs" role="group" aria-label="Filter designs"><button class="filter active" data-filter="all">All designs</button><button class="filter" data-filter="minimal">Minimal</button><button class="filter" data-filter="statement">Statement</button><button class="filter" data-filter="bridal">Bridal</button></div><span class="result-count" id="resultCount">06 designs</span></div><div class="product-grid" id="productGrid"></div></section>
+    <section class="custom-section" id="custom"><div class="custom-image"><img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85" alt="Artist's hands creating detailed art" /><span>made for<br />your moment</span></div><div class="custom-copy"><p class="eyebrow">Your story, in ink</p><h2>A design that is<br /><em>only yours.</em></h2><p>Share the things you love, the places you’ve been, the people you’re celebrating. We’ll turn your story into a one-of-one henna design, drawn by hand and delivered to your door.</p><ul><li><b>01</b> Tell us your idea</li><li><b>02</b> We draw a little magic</li><li><b>03</b> You wear it proudly</li></ul><button class="button button-terracotta" id="startCustom">Start a custom commission <span>↗</span></button></div></section>
+    <section class="story-section" id="story"><div class="story-mark">H<br /><small>&</small><br />H</div><div><p class="eyebrow">A slower kind of beauty</p><h2>Made with <em>intention.</em></h2><p class="story-text">Hearth & Henna began at a kitchen table with a cone of paste, a stack of sketchbooks, and a belief that beauty feels better when you know who made it. Today, every design is still drawn, packed, and sent with the same care.</p><a href="#custom" class="text-link">Read our story <span>↗</span></a></div><div class="quote">“The most<br />beautiful things<br /><em>take a little time.</em>”</div></section>
+  </main>
+  <footer><a class="logo" href="#top"><span>H</span>earth <i>&</i> Henna</a><p>Temporary art. Permanent feeling.</p><div class="footer-links"><a href="#shop">Shop</a><a href="#custom">Commissions</a><a href="mailto:hello@hearthandhenna.com">Contact</a></div></footer>
+  <div class="overlay" id="overlay"></div><aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag"><div class="drawer-head"><h2>Your bag <span id="drawerCount">(0)</span></h2><button class="close-button" id="closeCart" aria-label="Close shopping bag">×</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is waiting for a little wonder.</p></div><div class="cart-footer"><div><span>Subtotal</span><strong id="subtotal">$0</strong></div><button class="button button-dark checkout" id="checkout">Continue to checkout <span>↗</span></button><small>Taxes and shipping calculated at checkout</small></div></aside>
+  <dialog id="customDialog"><button class="close-button" id="closeDialog" aria-label="Close custom commission form">×</button><p class="eyebrow">Custom commission</p><h2>Let’s make something<br /><em>only yours.</em></h2><p class="dialog-intro">Tell us a little about the moment you’re marking. We’ll reply within 2–3 business days.</p><form id="customForm"><label>Your name<input required name="name" placeholder="First and last name" /></label><label>Your email<input required type="email" name="email" placeholder="you@email.com" /></label><label>Tell us your idea<textarea required name="idea" rows="3" placeholder="A moon, wildflowers, my grandmother's garden..."></textarea></label><button class="button button-terracotta" type="submit">Send my idea <span>↗</span></button></form></dialog>
+  <div class="toast" id="toast" role="status"></div><script src="script.js"></script>
+</body>
+</html>
