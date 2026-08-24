@@ -1,0 +1,7 @@
+# Ignore raw data and local databases
+*.csv
+*.db
+
+# Ignore system and Python temporary files
+.DS_Store
+__pycache__/
